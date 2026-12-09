@@ -21,6 +21,10 @@ Cost: none. Undo: `python install/setup.py uninstall --yes` removes exactly what
 | install Node or Git yourself if the plan says one is missing | shows the exact command; never installs them for you |
 | restart Claude Code at the end | tells you when |
 
+<!-- step: setup-00 -->
+## setup-00 - First: one list of what your computer is missing
+The agent first checks everything both repositories need (git, Node, the `claude` command, uv and Python, FFmpeg) and shows ONE list with the command and the time for each fix. Passwords for your computer go only into the system window or the terminal, never into the chat; no characters appear while you type, that is normal; at "Press RETURN" press only Enter. When the list is done, quit and reopen the Claude app.
+
 <!-- step: setup-01 -->
 ## setup-01 - Open Claude Code and paste the link
 Open Claude Code in any folder, paste the repository link and write "Install this" (or the Hebrew "תתקין את זה"). If you write Hebrew, the whole conversation is in Hebrew.
